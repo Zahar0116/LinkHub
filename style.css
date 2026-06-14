@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-family: sans-serif;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    border: 5px solid rgb(117, 59, 117);
+    border-radius: 25px;
+    padding: 30px;
+}
+
+.avatar {
+    width: 200px;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-direction: column;
+}
+
+.btn {
+    border: 5px solid rgb(117, 59, 117);
+    border-radius: 25px;
+    padding: 10px;
+    width: 100%;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(117, 59, 117);
+    font-weight: 400;
+}
+
+.status {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+* {
+    box-sizing: border-box;
+}
