@@ -1,4 +1,7 @@
 body {
+    background-image: url(assets/SR2bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
     display: flex;
     justify-content: center;
     text-align: center;
@@ -13,6 +16,7 @@ body {
     border: 5px solid rgb(117, 59, 117);
     border-radius: 25px;
     padding: 30px;
+    background-color: white;
 }
 
 .avatar {
