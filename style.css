@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Alien+Block&family=Playpen+Sans:wght@100..800&display=swap');
+
+
 body {
     background-image: url(assets/SR2bg.png);
     background-repeat: no-repeat;
@@ -5,7 +8,7 @@ body {
     display: flex;
     justify-content: center;
     text-align: center;
-    font-family: sans-serif;
+    font-family: Playpen Sans;
     align-items: center;
     height: 100vh;
     margin: 0;
