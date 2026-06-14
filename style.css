@@ -13,10 +13,13 @@ body {
 }
 
 .card {
-    border: 5px solid rgb(117, 59, 117);
-    border-radius: 25px;
-    padding: 30px;
-    background-color: white;
+    padding: 70px 30px;
+    background: rgba(162, 85, 147, 0.58);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(12.1px);
+    -webkit-backdrop-filter: blur(12.1px);
+    width: 500px;
 }
 
 .avatar {
